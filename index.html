@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SyncWatch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎬 SyncWatch</h1>
+
+<div class="join">
+<input id="name" placeholder="Display Name">
+<input id="callId" placeholder="Call ID">
+<button id="create">Create Room</button>
+<button id="join">Join Room</button>
+</div>
+
+<video id="movie" controls></video>
+
+<div class="videos">
+
+<video id="localVideo" autoplay muted></video>
+
+<video id="remoteVideo" autoplay></video>
+
+</div>
+
+<div class="controls">
+
+<button id="playBtn">Play</button>
+<button id="pauseBtn">Pause</button>
+
+<button id="micBtn">🎤</button>
+
+<button id="camBtn">📷</button>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
